@@ -29,6 +29,9 @@ const external: string[] = [
   "bluebird",
   "twig",
   "ejs",
+  "graphql",
+  "@graphql-tools/merge",
+  "@graphql-tools/schema",
   "tslib",
 ];
 
