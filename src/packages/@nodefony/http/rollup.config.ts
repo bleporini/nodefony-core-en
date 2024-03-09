@@ -22,6 +22,8 @@ const sourcemapPathTransform = createPathTransform({
 
 const external: string[] = [
   "nodefony",
+  "@nodefony/sequelize",
+  "@nodefony/mongoose",
   "cli-color",
   "cookie",
   "formidable",
