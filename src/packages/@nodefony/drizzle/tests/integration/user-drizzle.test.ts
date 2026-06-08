@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { entityRegistry, ormRegistry } from "@nodefony/orm-core";
 import { DrizzleOrm } from "../../nodefony/src/orm-core/index";
 import {
-  DrizzleUserRepository,
   registerUserEntity,
   type UserRow,
-} from "../../nodefony/src/user/index";
+} from "../../nodefony/entity/userTable";
+import { DrizzleUserRepository } from "../../nodefony/src/DrizzleUserRepository";
 
 const ORM = "db_user_test";
 
