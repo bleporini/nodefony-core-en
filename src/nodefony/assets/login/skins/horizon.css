@@ -141,3 +141,18 @@
 .nf-sub {
   margin-top: 2px;
 }
+
+/* Petit écran : la carte postale ne doit pas pousser le bouton hors de l'écran.
+   Le bandeau rétrécit sur un écran COURT (téléphone, fenêtre basse), et la
+   scène reprend les marges serrées de login.css — la règle ci-dessus, posée
+   sans condition, les écrasait. */
+@media (max-height: 760px) {
+  :root {
+    --nf-login-band-height: 96px;
+  }
+}
+@media (max-width: 520px) {
+  .nf-stage {
+    padding: 16px 12px 24px;
+  }
+}
