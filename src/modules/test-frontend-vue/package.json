@@ -34,10 +34,10 @@
     "@nodefony/framework": "*",
     "@nodefony/frontend": "*",
     "@nodefony/http": "*",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "nodefony": "*",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.2"
   },
   "license": "Apache-2.0"
 }
