@@ -35,9 +35,9 @@
     "@nodefony/frontend": "*",
     "@nodefony/http": "*",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "nodefony": "*",
-    "svelte-check": "4.7.9"
+    "svelte-check": "4.8.1"
   },
   "license": "Apache-2.0"
 }
